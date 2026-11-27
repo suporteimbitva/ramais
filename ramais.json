@@ -41,7 +41,7 @@
     },
     {
       "ramal": "238",
-      "setor": "Contabilidade – Empenho (Cleciane)",
+      "setor": "Contabilidade – Empenho",
       "secretaria": "Secretaria Municipal de Administração",
       "grupo": "Administrativo",
       "telefones": [
@@ -50,7 +50,7 @@
     },
     {
       "ramal": "239",
-      "setor": "Licitação – Contratos (Patrícia)",
+      "setor": "Licitação – Contratos",
       "secretaria": "Secretaria Municipal de Administração",
       "grupo": "Administrativo",
       "telefones": [
@@ -114,7 +114,7 @@
     },
     {
       "ramal": "246",
-      "setor": "Contabilidade (Gesiel)",
+      "setor": "Contabilidade",
       "secretaria": "Secretaria Municipal de Administração",
       "grupo": "Administrativo",
       "telefones": [
@@ -146,7 +146,7 @@
     },
     {
       "ramal": "299",
-      "setor": "Tecnologia da Informação (TI)",
+      "setor": "Departamento de TI",
       "secretaria": "Secretaria Municipal de Administração",
       "grupo": "Administrativo",
       "telefones": [
@@ -471,7 +471,7 @@
     },
     {
       "ramal": "226",
-      "setor": "Vigilância Sanitária - ANGELA",
+      "setor": "Vigilância Sanitária",
       "secretaria": "Secretaria Municipal de Saúde",
       "grupo": "Demais serviços",
       "telefones": [
