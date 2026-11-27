@@ -1,0 +1,635 @@
+{
+  "atualizado": "2026-11-27",
+  "ramais": [
+    {
+      "ramal": "233",
+      "setor": "RECEPÇÃO",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "234",
+      "setor": "TRIBUTAÇÃO",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "235",
+      "setor": "FISCALIZAÇÃO",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "236",
+      "setor": "RH",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "238",
+      "setor": "CONTABIL EMPENHO",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "239",
+      "setor": "LICITA CONTRATOS",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "240",
+      "setor": "FINANCEIRO",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "241",
+      "setor": "CONTROLE INTERNO",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "242",
+      "setor": "GABINETE",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "243",
+      "setor": "COMPRAS",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "244",
+      "setor": "JURÍDICO",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "245",
+      "setor": "CONVÊNIOS",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "246",
+      "setor": "CONTABILIDADE",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "268",
+      "setor": "PREVIDÊNCIA",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "299",
+      "setor": "Tecnologia da Informação (TI)",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "232",
+      "setor": "Unibem",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Unidades vinculadas"
+    },
+    {
+      "ramal": "111",
+      "setor": "Defesa Civil",
+      "secretaria": "Secretaria Municipal de Administração",
+      "grupo": "Unidades vinculadas"
+    },
+    {
+      "ramal": "216",
+      "setor": "Secretário de Saúde 2",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "217",
+      "setor": "SMS - ASSISTENTE SOCIAL",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "218",
+      "setor": "SMS - RH",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "219",
+      "setor": "SMS - CHEFE ENFERM",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "220",
+      "setor": "Secretário de Saúde 1",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "221",
+      "setor": "SMS - ADMIN SAÚDE",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "222",
+      "setor": "SMS - TRANSPORTE",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "223",
+      "setor": "SMS - MARCAÇÃO",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "224",
+      "setor": "SMS - CHEFE ODONTO",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "200",
+      "setor": "Posto de Saúde de Restinga",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Unidades de saúde"
+    },
+    {
+      "ramal": "201",
+      "setor": "Posto de Saúde de Bela Vista",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Unidades de saúde"
+    },
+    {
+      "ramal": "202",
+      "setor": "Posto de Saúde de Ribeira",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Unidades de saúde"
+    },
+    {
+      "ramal": "203",
+      "setor": "Posto de Saúde de Palmar",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Unidades de saúde"
+    },
+    {
+      "ramal": "204",
+      "setor": "Posto de Saúde de Lontrão",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Unidades de saúde"
+    },
+    {
+      "ramal": "205",
+      "setor": "Posto de Saúde de Mato Branco",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Unidades de saúde"
+    },
+    {
+      "ramal": "206",
+      "setor": "Posto de Saúde Vila Nova",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Unidades de saúde"
+    },
+    {
+      "ramal": "207",
+      "setor": "Posto de Saúde de Apiaba",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Unidades de saúde"
+    },
+    {
+      "ramal": "208",
+      "setor": "Posto de Saúde Jardim Tângara",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Unidades de saúde"
+    },
+    {
+      "ramal": "209",
+      "setor": "UBS Dioneia Pereira Manosso Correia",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Unidades de saúde"
+    },
+    {
+      "ramal": "210",
+      "setor": "Unidade de Saúde Eloir Chaves",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Unidades de saúde"
+    },
+    {
+      "ramal": "211",
+      "setor": "UBS Kelly Cristina Menon",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Unidades de saúde"
+    },
+    {
+      "ramal": "120",
+      "setor": "Pronto Atendimento — Recepção",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Pronto Atendimento"
+    },
+    {
+      "ramal": "228",
+      "setor": "Pronto Atendimento — CHEFE MÉDICOS",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Pronto Atendimento"
+    },
+    {
+      "ramal": "229",
+      "setor": "Pronto Atendimento — FARMÁCIA",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Pronto Atendimento"
+    },
+    {
+      "ramal": "230",
+      "setor": "Pronto Atendimento — ENFERMAGEM",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Pronto Atendimento"
+    },
+    {
+      "ramal": "269",
+      "setor": "Pronto Atendimento — CHEFE PA",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Pronto Atendimento"
+    },
+    {
+      "ramal": "294",
+      "setor": "Pronto Atendimento — PA",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Pronto Atendimento"
+    },
+    {
+      "ramal": "279",
+      "setor": "Farmácia Municipal",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Farmácia Municipal"
+    },
+    {
+      "ramal": "360",
+      "setor": "Farmácia Municipal",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Farmácia Municipal"
+    },
+    {
+      "ramal": "212",
+      "setor": "Academia da Saúde",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Demais serviços"
+    },
+    {
+      "ramal": "213",
+      "setor": "Fisioterapia",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Demais serviços"
+    },
+    {
+      "ramal": "214",
+      "setor": "CAPS - Recepção",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Demais serviços"
+    },
+    {
+      "ramal": "215",
+      "setor": "CAPS - CHEFE ADMIN",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Demais serviços"
+    },
+    {
+      "ramal": "226",
+      "setor": "Vigilância Sanitária - ANGELA",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Demais serviços"
+    },
+    {
+      "ramal": "227",
+      "setor": "Vigilância Sanitária - CHEFE",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Demais serviços"
+    },
+    {
+      "ramal": "698",
+      "setor": "Centro de Especialidades",
+      "secretaria": "Secretaria Municipal de Saúde",
+      "grupo": "Demais serviços"
+    },
+    {
+      "ramal": "271",
+      "setor": "SMEI - COMPRAS",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "272",
+      "setor": "SMEI - RH",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "273",
+      "setor": "SMEI - SECRETÁRIA",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "274",
+      "setor": "SMEI - ASSESSORES PEDAGÓGICOS",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "275",
+      "setor": "Secretaria de Educação — Administrativo",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "825",
+      "setor": "Secretaria de Educação — Administrativo",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "253",
+      "setor": "Escola Municipal Emma Horst Volpi",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "254",
+      "setor": "Escola Rural Municipal de Barro Preto",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "255",
+      "setor": "Escola Municipal do Campo Prof. Dolores",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "256",
+      "setor": "Escola Municipal Santa Terezinha",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "257",
+      "setor": "Escola Municipal Tancredo Almeida Neves",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "258",
+      "setor": "Escola Municipal Jardim Tangará",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "259",
+      "setor": "Escola Municipal Maria Boska Pedroso",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "260",
+      "setor": "Escola Municipal Maria Olívia A. Pontarolo",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "261",
+      "setor": "Escola Municipal Prof. Jacob Brenner de Barros",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "262",
+      "setor": "Escola Municipal São Miguel Arcanjo",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "263",
+      "setor": "Escola Rural Municipal de Apiaba",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "264",
+      "setor": "Escola Rural Municipal de Cachoeirinha",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "265",
+      "setor": "Escola Rural Municipal Colônia Bela Vista",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "266",
+      "setor": "Escola Rural Municipal de Restinga",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Escolas"
+    },
+    {
+      "ramal": "247",
+      "setor": "CMEI Anjo da Guarda",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "CMEIs"
+    },
+    {
+      "ramal": "248",
+      "setor": "CMEI Algodão Doce",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "CMEIs"
+    },
+    {
+      "ramal": "249",
+      "setor": "CMEI Espaço de Vida",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "CMEIs"
+    },
+    {
+      "ramal": "250",
+      "setor": "CMEI Estrela Guia",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "CMEIs"
+    },
+    {
+      "ramal": "251",
+      "setor": "CMEI Pequenos Pensadores",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "CMEIs"
+    },
+    {
+      "ramal": "252",
+      "setor": "CMEI Sementes do Saber",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "CMEIs"
+    },
+    {
+      "ramal": "276",
+      "setor": "Centro de Atendimento Educacional Especializado — CAEE",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Educação especial"
+    },
+    {
+      "ramal": "277",
+      "setor": "Centro de Atendimento Educacional Especializado — CAEE",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Educação especial"
+    },
+    {
+      "ramal": "278",
+      "setor": "Centro de Atendimento Educacional Especializado — CAEE",
+      "secretaria": "Secretaria Municipal de Educação",
+      "grupo": "Educação especial"
+    },
+    {
+      "ramal": "286",
+      "setor": "Compras - SMAS",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "287",
+      "setor": "Programa do Leite - SMAS",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "288",
+      "setor": "Licitação - SMAS",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "289",
+      "setor": "Cadastro Único - SMAS",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "290",
+      "setor": "Secretário SMAS",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "291",
+      "setor": "Habitação - SMAS",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "489",
+      "setor": "Recepção - SMAS",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Administrativo"
+    },
+    {
+      "ramal": "225",
+      "setor": "CONSELHO Tutelar",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Unidades e serviços"
+    },
+    {
+      "ramal": "231",
+      "setor": "SMAS - AG TRABALHADOR",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Unidades e serviços"
+    },
+    {
+      "ramal": "280",
+      "setor": "Casa-Lar - ASSIS SOCIAL",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Unidades e serviços"
+    },
+    {
+      "ramal": "281",
+      "setor": "Casa-Lar Administrativo - ASSIS SOCIAL",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Unidades e serviços"
+    },
+    {
+      "ramal": "282",
+      "setor": "CREAS - ASSIS SOCIAL",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Unidades e serviços"
+    },
+    {
+      "ramal": "283",
+      "setor": "CREAS - ASSIS SOCIAL",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Unidades e serviços"
+    },
+    {
+      "ramal": "284",
+      "setor": "CRAS Mato Branco - ASSIS SOCIAL",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Unidades e serviços"
+    },
+    {
+      "ramal": "285",
+      "setor": "CRAS Vila Nova - ASSIS SOCIAL",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Unidades e serviços"
+    },
+    {
+      "ramal": "651",
+      "setor": "CRAS Tangará - ASSIS SOCIAL",
+      "secretaria": "Secretaria Municipal de Assistência Social",
+      "grupo": "Unidades e serviços"
+    },
+    {
+      "ramal": "237",
+      "setor": "Agricultura e Pecuária - Recepção",
+      "secretaria": "Secretaria de Agricultura e Pecuária",
+      "grupo": ""
+    },
+    {
+      "ramal": "292",
+      "setor": "Agricultura e Pecuária - Secretária",
+      "secretaria": "Secretaria de Agricultura e Pecuária",
+      "grupo": ""
+    },
+    {
+      "ramal": "293",
+      "setor": "Secretaria de Meio Ambiente",
+      "secretaria": "Secretaria de Meio Ambiente",
+      "grupo": ""
+    },
+    {
+      "ramal": "342",
+      "setor": "Setor de Identificação",
+      "secretaria": "Secretaria de Meio Ambiente",
+      "grupo": ""
+    },
+    {
+      "ramal": "270",
+      "setor": "Secretaria de Infraestrutura",
+      "secretaria": "Secretaria de Infraestrutura",
+      "grupo": ""
+    },
+    {
+      "ramal": "464",
+      "setor": "Secretaria de Esportes",
+      "secretaria": "Secretaria de Esportes, Recreação e Cultura",
+      "grupo": ""
+    },
+    {
+      "ramal": "267",
+      "setor": "Cultura / Biblioteca",
+      "secretaria": "Secretaria de Esportes, Recreação e Cultura",
+      "grupo": ""
+    }
+  ]
+}
