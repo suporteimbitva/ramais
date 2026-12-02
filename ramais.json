@@ -1,971 +1,931 @@
 {
-  "atualizado": "2026-11-27",
-  "ramais": [
+  "atualizado": "02/12/2026",
+  "grupos": [
     {
-      "ramal": "233",
-      "setor": "Recepção",
       "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0233",
-        "(42) 3436-1233",
-        "(42) 3436-1639"
+      "categoria": "ADMINISTRATIVO",
+      "contatos": [
+        {
+          "setor": "Recepção",
+          "ramais": [
+            "233"
+          ],
+          "telefones": [
+            "3436-1233",
+            "3436-1639"
+          ]
+        },
+        {
+          "setor": "Tributação",
+          "ramais": [
+            "234"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Fiscalização",
+          "ramais": [
+            "235"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "RH",
+          "ramais": [
+            "236"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Contabilidade – Empenho",
+          "ramais": [
+            "238"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Licitação – Contratos",
+          "ramais": [
+            "239"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Financeiro",
+          "ramais": [
+            "240"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Controle Interno",
+          "ramais": [
+            "241"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Gabinete",
+          "ramais": [
+            "242"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Compras",
+          "ramais": [
+            "243"
+          ],
+          "telefones": [
+            "3436-1780"
+          ]
+        },
+        {
+          "setor": "Jurídico",
+          "ramais": [
+            "244"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Convênios",
+          "ramais": [
+            "245"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Contabilidade",
+          "ramais": [
+            "246"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Previdência",
+          "ramais": [
+            "268"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Engenharia",
+          "ramais": [
+            "639",
+            "300"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Departamento de TI",
+          "ramais": [
+            "299"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Licitação – Pregoeiros",
+          "ramais": [
+            "780"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Setor de Identificação",
+          "ramais": [
+            "277"
+          ],
+          "telefones": [
+            "3436-1277"
+          ]
+        }
       ]
     },
     {
-      "ramal": "234",
-      "setor": "Tributação",
       "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0234"
+      "categoria": "UNIDADES VINCULADAS",
+      "contatos": [
+        {
+          "setor": "Unibem",
+          "ramais": [
+            "232"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Defesa Civil",
+          "ramais": [
+            "111"
+          ],
+          "telefones": [
+            "3436-4111",
+            "199"
+          ]
+        }
       ]
     },
     {
-      "ramal": "235",
-      "setor": "Fiscalização",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0235"
-      ]
-    },
-    {
-      "ramal": "236",
-      "setor": "RH",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0236"
-      ]
-    },
-    {
-      "ramal": "238",
-      "setor": "Contabilidade – Empenho",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0238"
-      ]
-    },
-    {
-      "ramal": "239",
-      "setor": "Licitação – Contratos",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0239"
-      ]
-    },
-    {
-      "ramal": "240",
-      "setor": "Financeiro",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0240"
-      ]
-    },
-    {
-      "ramal": "241",
-      "setor": "Controle Interno",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0241"
-      ]
-    },
-    {
-      "ramal": "242",
-      "setor": "Gabinete",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0242"
-      ]
-    },
-    {
-      "ramal": "243",
-      "setor": "Compras",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0243",
-        "(42) 3436-1780"
-      ]
-    },
-    {
-      "ramal": "244",
-      "setor": "Jurídico",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0244"
-      ]
-    },
-    {
-      "ramal": "245",
-      "setor": "Convênios",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0245"
-      ]
-    },
-    {
-      "ramal": "246",
-      "setor": "Contabilidade",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0246"
-      ]
-    },
-    {
-      "ramal": "268",
-      "setor": "Previdência",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0268"
-      ]
-    },
-    {
-      "ramal": "639",
-      "setor": "Engenharia",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": []
-    },
-    {
-      "ramal": "780",
-      "setor": "Licitação – Pregoeiros",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": []
-    },
-    {
-      "ramal": "299",
-      "setor": "Departamento de TI",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0299"
-      ]
-    },
-    {
-      "ramal": "232",
-      "setor": "Unibem",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Unidades vinculadas",
-      "telefones": [
-        "(42) 2828-0232"
-      ]
-    },
-    {
-      "ramal": "111",
-      "setor": "Defesa Civil",
-      "secretaria": "Secretaria Municipal de Administração",
-      "grupo": "Unidades vinculadas",
-      "telefones": [
-        "(42) 2828-0065",
-        "(42) 3436-4111",
-        "199"
-      ]
-    },
-    {
-      "ramal": "216",
-      "setor": "Secretário de Saúde 2",
       "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0216"
+      "categoria": "ADMINISTRATIVO",
+      "contatos": [
+        {
+          "setor": "SMS - ASSISTENTE SOCIAL",
+          "ramais": [
+            "217"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "SMS - RH",
+          "ramais": [
+            "218"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "SMS - CHEFE ENFERM",
+          "ramais": [
+            "219"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Secretário de Saúde",
+          "ramais": [
+            "220"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "SMS - ADMIN SAÚDE",
+          "ramais": [
+            "221"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "SMS - TRANSPORTE",
+          "ramais": [
+            "222"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "SMS - MARCAÇÃO",
+          "ramais": [
+            "223"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "SMS - CHEFE ODONTO",
+          "ramais": [
+            "224"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Recepção da Saúde",
+          "ramais": [
+            "379"
+          ],
+          "telefones": [
+            "3436-1379"
+          ]
+        }
       ]
     },
     {
-      "ramal": "217",
-      "setor": "SMS - ASSISTENTE SOCIAL",
       "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0217"
+      "categoria": "UNIDADES DE SAÚDE",
+      "contatos": [
+        {
+          "setor": "Posto de Saúde de Restinga",
+          "ramais": [
+            "200"
+          ],
+          "telefones": [
+            "2828-0200"
+          ]
+        },
+        {
+          "setor": "Posto de Saúde de Bela Vista",
+          "ramais": [
+            "201"
+          ],
+          "telefones": [
+            "2828-0201"
+          ]
+        },
+        {
+          "setor": "Posto de Saúde de Ribeira",
+          "ramais": [
+            "202"
+          ],
+          "telefones": [
+            "2828-0202"
+          ]
+        },
+        {
+          "setor": "Posto de Saúde de Palmar",
+          "ramais": [
+            "203"
+          ],
+          "telefones": [
+            "2828-0203"
+          ]
+        },
+        {
+          "setor": "Posto de Saúde de Lontrão",
+          "ramais": [
+            "204"
+          ],
+          "telefones": [
+            "2828-0204"
+          ]
+        },
+        {
+          "setor": "Posto de Saúde de Mato Branco",
+          "ramais": [
+            "205"
+          ],
+          "telefones": [
+            "2828-0205"
+          ]
+        },
+        {
+          "setor": "Posto de Saúde Vila Nova",
+          "ramais": [
+            "206"
+          ],
+          "telefones": [
+            "2828-0206"
+          ]
+        },
+        {
+          "setor": "Posto de Saúde de Apiaba",
+          "ramais": [
+            "207"
+          ],
+          "telefones": [
+            "2828-0207"
+          ]
+        },
+        {
+          "setor": "Posto de Saúde Jardim Tangará",
+          "ramais": [
+            "208"
+          ],
+          "telefones": [
+            "2828-0208"
+          ]
+        },
+        {
+          "setor": "UBS Dioneia Pereira Manosso Correia",
+          "ramais": [
+            "209"
+          ],
+          "telefones": [
+            "2828-0209"
+          ]
+        },
+        {
+          "setor": "Unidade de Saúde Eloir Chaves",
+          "ramais": [
+            "210"
+          ],
+          "telefones": [
+            "2828-0210"
+          ]
+        },
+        {
+          "setor": "UBS Kelly Cristina Menon",
+          "ramais": [
+            "211"
+          ],
+          "telefones": [
+            "2828-0211"
+          ]
+        }
       ]
     },
     {
-      "ramal": "218",
-      "setor": "SMS - RH",
       "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0218"
+      "categoria": "PRONTO ATENDIMENTO",
+      "contatos": [
+        {
+          "setor": "Pronto Atendimento — Recepção",
+          "ramais": [
+            "120"
+          ],
+          "telefones": [
+            "3436-4120"
+          ]
+        },
+        {
+          "setor": "Pronto Atendimento — FARMÁCIA",
+          "ramais": [
+            "229"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Pronto Atendimento — ENFERMAGEM",
+          "ramais": [
+            "230"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Pronto Atendimento — CHEFE PA",
+          "ramais": [
+            "269"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Pronto Atendimento — PA",
+          "ramais": [
+            "294"
+          ],
+          "telefones": []
+        }
       ]
     },
     {
-      "ramal": "219",
-      "setor": "SMS - CHEFE ENFERM",
       "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0219"
+      "categoria": "FARMÁCIA MUNICIPAL",
+      "contatos": [
+        {
+          "setor": "Farmácia Municipal",
+          "ramais": [
+            "279",
+            "360"
+          ],
+          "telefones": [
+            "3436-1360"
+          ]
+        }
       ]
     },
     {
-      "ramal": "220",
-      "setor": "Secretário de Saúde 1",
       "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0220"
+      "categoria": "DEMAIS SERVIÇOS",
+      "contatos": [
+        {
+          "setor": "Academia da Saúde",
+          "ramais": [
+            "212"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Fisioterapia",
+          "ramais": [
+            "213"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "CAPS - Recepção",
+          "ramais": [
+            "214"
+          ],
+          "telefones": [
+            "2828-0214"
+          ]
+        },
+        {
+          "setor": "CAPS – Chefia Administrativa",
+          "ramais": [
+            "215"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Vigilância Sanitária",
+          "ramais": [
+            "226"
+          ],
+          "telefones": [
+            "2828-0226"
+          ]
+        },
+        {
+          "setor": "Vigilância Sanitária – Chefia",
+          "ramais": [
+            "227"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Centro Especializado de Saúde",
+          "ramais": [
+            "698"
+          ],
+          "telefones": [
+            "3436-1698"
+          ]
+        }
       ]
     },
     {
-      "ramal": "221",
-      "setor": "SMS - ADMIN SAÚDE",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0221"
-      ]
-    },
-    {
-      "ramal": "222",
-      "setor": "SMS - TRANSPORTE",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0222"
-      ]
-    },
-    {
-      "ramal": "223",
-      "setor": "SMS - MARCAÇÃO",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0223"
-      ]
-    },
-    {
-      "ramal": "224",
-      "setor": "SMS - CHEFE ODONTO",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0224"
-      ]
-    },
-    {
-      "ramal": "200",
-      "setor": "Posto de Saúde de Restinga",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Unidades de saúde",
-      "telefones": [
-        "(42) 2828-0200"
-      ]
-    },
-    {
-      "ramal": "201",
-      "setor": "Posto de Saúde de Bela Vista",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Unidades de saúde",
-      "telefones": [
-        "(42) 2828-0201"
-      ]
-    },
-    {
-      "ramal": "202",
-      "setor": "Posto de Saúde de Ribeira",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Unidades de saúde",
-      "telefones": [
-        "(42) 2828-0202"
-      ]
-    },
-    {
-      "ramal": "203",
-      "setor": "Posto de Saúde de Palmar",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Unidades de saúde",
-      "telefones": [
-        "(42) 2828-0203"
-      ]
-    },
-    {
-      "ramal": "204",
-      "setor": "Posto de Saúde de Lontrão",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Unidades de saúde",
-      "telefones": [
-        "(42) 2828-0204"
-      ]
-    },
-    {
-      "ramal": "205",
-      "setor": "Posto de Saúde de Mato Branco",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Unidades de saúde",
-      "telefones": [
-        "(42) 2828-0205"
-      ]
-    },
-    {
-      "ramal": "206",
-      "setor": "Posto de Saúde Vila Nova",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Unidades de saúde",
-      "telefones": [
-        "(42) 2828-0206"
-      ]
-    },
-    {
-      "ramal": "207",
-      "setor": "Posto de Saúde de Apiaba",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Unidades de saúde",
-      "telefones": [
-        "(42) 2828-0207"
-      ]
-    },
-    {
-      "ramal": "208",
-      "setor": "Posto de Saúde Jardim Tângara",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Unidades de saúde",
-      "telefones": [
-        "(42) 2828-0208"
-      ]
-    },
-    {
-      "ramal": "209",
-      "setor": "UBS Dioneia Pereira Manosso Correia",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Unidades de saúde",
-      "telefones": [
-        "(42) 2828-0209"
-      ]
-    },
-    {
-      "ramal": "210",
-      "setor": "Unidade de Saúde Eloir Chaves",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Unidades de saúde",
-      "telefones": [
-        "(42) 2828-0210"
-      ]
-    },
-    {
-      "ramal": "211",
-      "setor": "UBS Kelly Cristina Menon",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Unidades de saúde",
-      "telefones": [
-        "(42) 2828-0211"
-      ]
-    },
-    {
-      "ramal": "120",
-      "setor": "Pronto Atendimento — Recepção",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Pronto Atendimento",
-      "telefones": [
-        "(42) 3436-4120"
-      ]
-    },
-    {
-      "ramal": "228",
-      "setor": "Pronto Atendimento — CHEFE MÉDICOS",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Pronto Atendimento",
-      "telefones": [
-        "(42) 2828-0228"
-      ]
-    },
-    {
-      "ramal": "229",
-      "setor": "Pronto Atendimento — FARMÁCIA",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Pronto Atendimento",
-      "telefones": [
-        "(42) 2828-0229"
-      ]
-    },
-    {
-      "ramal": "230",
-      "setor": "Pronto Atendimento — ENFERMAGEM",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Pronto Atendimento",
-      "telefones": [
-        "(42) 2828-0230"
-      ]
-    },
-    {
-      "ramal": "269",
-      "setor": "Pronto Atendimento — CHEFE PA",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Pronto Atendimento",
-      "telefones": [
-        "(42) 2828-0269"
-      ]
-    },
-    {
-      "ramal": "294",
-      "setor": "Pronto Atendimento — PA",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Pronto Atendimento",
-      "telefones": [
-        "(42) 2828-0294"
-      ]
-    },
-    {
-      "ramal": "279",
-      "setor": "Farmácia Municipal",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Farmácia Municipal",
-      "telefones": [
-        "(42) 2828-0279"
-      ]
-    },
-    {
-      "ramal": "360",
-      "setor": "Farmácia Municipal",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Farmácia Municipal",
-      "telefones": [
-        "(42) 3436-1360"
-      ]
-    },
-    {
-      "ramal": "212",
-      "setor": "Academia da Saúde",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Demais serviços",
-      "telefones": [
-        "(42) 2828-0212"
-      ]
-    },
-    {
-      "ramal": "213",
-      "setor": "Fisioterapia",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Demais serviços",
-      "telefones": [
-        "(42) 2828-0213"
-      ]
-    },
-    {
-      "ramal": "214",
-      "setor": "CAPS - Recepção",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Demais serviços",
-      "telefones": [
-        "(42) 2828-0214"
-      ]
-    },
-    {
-      "ramal": "215",
-      "setor": "CAPS - CHEFE ADMIN",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Demais serviços",
-      "telefones": [
-        "(42) 2828-0215"
-      ]
-    },
-    {
-      "ramal": "226",
-      "setor": "Vigilância Sanitária",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Demais serviços",
-      "telefones": [
-        "(42) 2828-0226"
-      ]
-    },
-    {
-      "ramal": "227",
-      "setor": "Vigilância Sanitária - CHEFE",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Demais serviços",
-      "telefones": [
-        "(42) 2828-0227"
-      ]
-    },
-    {
-      "ramal": "698",
-      "setor": "Centro Especializado de Saúde",
-      "secretaria": "Secretaria Municipal de Saúde",
-      "grupo": "Demais serviços",
-      "telefones": [
-        "(42) 3436-1698"
-      ]
-    },
-    {
-      "ramal": "271",
-      "setor": "SMEI - COMPRAS",
       "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0271"
+      "categoria": "ADMINISTRATIVO",
+      "contatos": [
+        {
+          "setor": "SMEI - COMPRAS",
+          "ramais": [
+            "271"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "SMEI - RH",
+          "ramais": [
+            "272"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "SMEI - SECRETÁRIA",
+          "ramais": [
+            "273"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "SMEI - ASSESSORES PEDAGÓGICOS",
+          "ramais": [
+            "274"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Secretaria de Educação — Administrativo",
+          "ramais": [
+            "275"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Recepção da Educação",
+          "ramais": [
+            "825"
+          ],
+          "telefones": [
+            "3436-1825"
+          ]
+        }
       ]
     },
     {
-      "ramal": "272",
-      "setor": "SMEI - RH",
       "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0272"
+      "categoria": "ESCOLAS",
+      "contatos": [
+        {
+          "setor": "Escola Municipal Emma Horst Volpi",
+          "ramais": [
+            "253"
+          ],
+          "telefones": [
+            "2828-0253"
+          ]
+        },
+        {
+          "setor": "Escola Rural Municipal de Barro Preto",
+          "ramais": [
+            "254"
+          ],
+          "telefones": [
+            "2828-0254"
+          ]
+        },
+        {
+          "setor": "Escola Municipal do Campo Prof. Dolores",
+          "ramais": [
+            "255"
+          ],
+          "telefones": [
+            "2828-0255"
+          ]
+        },
+        {
+          "setor": "Escola Municipal Santa Terezinha",
+          "ramais": [
+            "256"
+          ],
+          "telefones": [
+            "2828-0256"
+          ]
+        },
+        {
+          "setor": "Escola Municipal Tancredo Almeida Neves",
+          "ramais": [
+            "257"
+          ],
+          "telefones": [
+            "2828-0257"
+          ]
+        },
+        {
+          "setor": "Escola Municipal Jardim Tangará",
+          "ramais": [
+            "258"
+          ],
+          "telefones": [
+            "2828-0258"
+          ]
+        },
+        {
+          "setor": "Escola Municipal Maria Boska Pedroso",
+          "ramais": [
+            "259"
+          ],
+          "telefones": [
+            "2828-0259"
+          ]
+        },
+        {
+          "setor": "Escola Municipal Maria Olívia A. Pontarolo",
+          "ramais": [
+            "260"
+          ],
+          "telefones": [
+            "2828-0260"
+          ]
+        },
+        {
+          "setor": "Escola Municipal Prof. Jacob Brenner de Barros",
+          "ramais": [
+            "261"
+          ],
+          "telefones": [
+            "2828-0261"
+          ]
+        },
+        {
+          "setor": "Escola Municipal São Miguel Arcanjo",
+          "ramais": [
+            "262"
+          ],
+          "telefones": [
+            "2828-0262"
+          ]
+        },
+        {
+          "setor": "Escola Rural Municipal de Apiaba",
+          "ramais": [
+            "263"
+          ],
+          "telefones": [
+            "2828-0263"
+          ]
+        },
+        {
+          "setor": "Escola Rural Municipal de Cachoeirinha",
+          "ramais": [
+            "264"
+          ],
+          "telefones": [
+            "2828-0264"
+          ]
+        },
+        {
+          "setor": "Escola Rural Municipal Colônia Bela Vista",
+          "ramais": [
+            "265"
+          ],
+          "telefones": [
+            "2828-0265"
+          ]
+        },
+        {
+          "setor": "Escola Rural Municipal de Restinga",
+          "ramais": [
+            "266"
+          ],
+          "telefones": [
+            "2828-0266"
+          ]
+        }
       ]
     },
     {
-      "ramal": "273",
-      "setor": "SMEI - SECRETÁRIA",
       "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0273"
+      "categoria": "CMEIS",
+      "contatos": [
+        {
+          "setor": "CMEI Anjo da Guarda",
+          "ramais": [
+            "247"
+          ],
+          "telefones": [
+            "2828-0247"
+          ]
+        },
+        {
+          "setor": "CMEI Algodão Doce",
+          "ramais": [
+            "248"
+          ],
+          "telefones": [
+            "2828-0248"
+          ]
+        },
+        {
+          "setor": "CMEI Espaço de Vida",
+          "ramais": [
+            "249"
+          ],
+          "telefones": [
+            "2828-0249"
+          ]
+        },
+        {
+          "setor": "CMEI Estrela Guia",
+          "ramais": [
+            "250"
+          ],
+          "telefones": [
+            "2828-0250"
+          ]
+        },
+        {
+          "setor": "CMEI Pequenos Pensadores",
+          "ramais": [
+            "251"
+          ],
+          "telefones": [
+            "2828-0251"
+          ]
+        },
+        {
+          "setor": "CMEI Sementes do Saber",
+          "ramais": [
+            "252"
+          ],
+          "telefones": [
+            "2828-0252"
+          ]
+        }
       ]
     },
     {
-      "ramal": "274",
-      "setor": "SMEI - ASSESSORES PEDAGÓGICOS",
       "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0274"
+      "categoria": "EDUCAÇÃO ESPECIAL",
+      "contatos": [
+        {
+          "setor": "Centro de Atendimento Educacional Especializado — CAEE",
+          "ramais": [
+            "276",
+            "278",
+            "342"
+          ],
+          "telefones": [
+            "3436-1342"
+          ]
+        }
       ]
     },
     {
-      "ramal": "275",
-      "setor": "Secretaria de Educação — Administrativo",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0275"
-      ]
-    },
-    {
-      "ramal": "825",
-      "setor": "Secretaria de Educação — Administrativo",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 3436-1825"
-      ]
-    },
-    {
-      "ramal": "253",
-      "setor": "Escola Municipal Emma Horst Volpi",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0253"
-      ]
-    },
-    {
-      "ramal": "254",
-      "setor": "Escola Rural Municipal de Barro Preto",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0254"
-      ]
-    },
-    {
-      "ramal": "255",
-      "setor": "Escola Municipal do Campo Prof. Dolores",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0255"
-      ]
-    },
-    {
-      "ramal": "256",
-      "setor": "Escola Municipal Santa Terezinha",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0256"
-      ]
-    },
-    {
-      "ramal": "257",
-      "setor": "Escola Municipal Tancredo Almeida Neves",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0257"
-      ]
-    },
-    {
-      "ramal": "258",
-      "setor": "Escola Municipal Jardim Tangará",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0258"
-      ]
-    },
-    {
-      "ramal": "259",
-      "setor": "Escola Municipal Maria Boska Pedroso",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0259"
-      ]
-    },
-    {
-      "ramal": "260",
-      "setor": "Escola Municipal Maria Olívia A. Pontarolo",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0260"
-      ]
-    },
-    {
-      "ramal": "261",
-      "setor": "Escola Municipal Prof. Jacob Brenner de Barros",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0261"
-      ]
-    },
-    {
-      "ramal": "262",
-      "setor": "Escola Municipal São Miguel Arcanjo",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0262"
-      ]
-    },
-    {
-      "ramal": "263",
-      "setor": "Escola Rural Municipal de Apiaba",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0263"
-      ]
-    },
-    {
-      "ramal": "264",
-      "setor": "Escola Rural Municipal de Cachoeirinha",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0264"
-      ]
-    },
-    {
-      "ramal": "265",
-      "setor": "Escola Rural Municipal Colônia Bela Vista",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0265"
-      ]
-    },
-    {
-      "ramal": "266",
-      "setor": "Escola Rural Municipal de Restinga",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Escolas",
-      "telefones": [
-        "(42) 2828-0266"
-      ]
-    },
-    {
-      "ramal": "247",
-      "setor": "CMEI Anjo da Guarda",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "CMEIs",
-      "telefones": [
-        "(42) 2828-0247"
-      ]
-    },
-    {
-      "ramal": "248",
-      "setor": "CMEI Algodão Doce",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "CMEIs",
-      "telefones": [
-        "(42) 2828-0248"
-      ]
-    },
-    {
-      "ramal": "249",
-      "setor": "CMEI Espaço de Vida",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "CMEIs",
-      "telefones": [
-        "(42) 2828-0249"
-      ]
-    },
-    {
-      "ramal": "250",
-      "setor": "CMEI Estrela Guia",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "CMEIs",
-      "telefones": [
-        "(42) 2828-0250"
-      ]
-    },
-    {
-      "ramal": "251",
-      "setor": "CMEI Pequenos Pensadores",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "CMEIs",
-      "telefones": [
-        "(42) 2828-0251"
-      ]
-    },
-    {
-      "ramal": "252",
-      "setor": "CMEI Sementes do Saber",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "CMEIs",
-      "telefones": [
-        "(42) 2828-0252"
-      ]
-    },
-    {
-      "ramal": "276",
-      "setor": "Centro de Atendimento Educacional Especializado — CAEE",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Educação especial",
-      "telefones": [
-        "(42) 2828-0276"
-      ]
-    },
-    {
-      "ramal": "277",
-      "setor": "Centro de Atendimento Educacional Especializado — CAEE",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Educação especial",
-      "telefones": [
-        "(42) 2828-0277",
-        "(42) 3436-1342"
-      ]
-    },
-    {
-      "ramal": "278",
-      "setor": "Centro de Atendimento Educacional Especializado — CAEE",
-      "secretaria": "Secretaria Municipal de Educação",
-      "grupo": "Educação especial",
-      "telefones": [
-        "(42) 2828-0278"
-      ]
-    },
-    {
-      "ramal": "286",
-      "setor": "Compras - SMAS",
       "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0286"
+      "categoria": "ADMINISTRATIVO",
+      "contatos": [
+        {
+          "setor": "Compras - SMAS",
+          "ramais": [
+            "286"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Programa do Leite - SMAS",
+          "ramais": [
+            "287"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Licitação - SMAS",
+          "ramais": [
+            "288"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Cadastro Único - SMAS",
+          "ramais": [
+            "289"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Secretário SMAS",
+          "ramais": [
+            "290"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Habitação - SMAS",
+          "ramais": [
+            "291"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Recepção - SMAS",
+          "ramais": [
+            "489"
+          ],
+          "telefones": [
+            "3436-2489"
+          ]
+        }
       ]
     },
     {
-      "ramal": "287",
-      "setor": "Programa do Leite - SMAS",
       "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0287"
+      "categoria": "UNIDADES E SERVIÇOS",
+      "contatos": [
+        {
+          "setor": "CONSELHO Tutelar",
+          "ramais": [
+            "225"
+          ],
+          "telefones": [
+            "2828-0225"
+          ]
+        },
+        {
+          "setor": "SMAS - AG TRABALHADOR",
+          "ramais": [
+            "231"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Casa-Lar - ASSIS SOCIAL",
+          "ramais": [
+            "280"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "Casa-Lar Administrativo - ASSIS SOCIAL",
+          "ramais": [
+            "281"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "CREAS - ASSIS SOCIAL",
+          "ramais": [
+            "282",
+            "283"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "CRAS Mato Branco - ASSIS SOCIAL",
+          "ramais": [
+            "284"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "CRAS Vila Nova - ASSIS SOCIAL",
+          "ramais": [
+            "285"
+          ],
+          "telefones": []
+        },
+        {
+          "setor": "CRAS Tangará - ASSIS SOCIAL",
+          "ramais": [
+            "651"
+          ],
+          "telefones": [
+            "3436-2651"
+          ]
+        }
       ]
     },
     {
-      "ramal": "288",
-      "setor": "Licitação - SMAS",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0288"
-      ]
-    },
-    {
-      "ramal": "289",
-      "setor": "Cadastro Único - SMAS",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0289"
-      ]
-    },
-    {
-      "ramal": "290",
-      "setor": "Secretário SMAS",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0290"
-      ]
-    },
-    {
-      "ramal": "291",
-      "setor": "Habitação - SMAS",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 2828-0291"
-      ]
-    },
-    {
-      "ramal": "489",
-      "setor": "Recepção - SMAS",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Administrativo",
-      "telefones": [
-        "(42) 3436-2489"
-      ]
-    },
-    {
-      "ramal": "225",
-      "setor": "CONSELHO Tutelar",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Unidades e serviços",
-      "telefones": [
-        "(42) 2828-0225"
-      ]
-    },
-    {
-      "ramal": "231",
-      "setor": "SMAS - AG TRABALHADOR",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Unidades e serviços",
-      "telefones": [
-        "(42) 2828-0231"
-      ]
-    },
-    {
-      "ramal": "280",
-      "setor": "Casa-Lar - ASSIS SOCIAL",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Unidades e serviços",
-      "telefones": [
-        "(42) 2828-0280"
-      ]
-    },
-    {
-      "ramal": "281",
-      "setor": "Casa-Lar Administrativo - ASSIS SOCIAL",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Unidades e serviços",
-      "telefones": [
-        "(42) 2828-0281"
-      ]
-    },
-    {
-      "ramal": "282",
-      "setor": "CREAS - ASSIS SOCIAL",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Unidades e serviços",
-      "telefones": [
-        "(42) 2828-0282"
-      ]
-    },
-    {
-      "ramal": "283",
-      "setor": "CREAS - ASSIS SOCIAL",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Unidades e serviços",
-      "telefones": [
-        "(42) 2828-0283"
-      ]
-    },
-    {
-      "ramal": "284",
-      "setor": "CRAS Mato Branco - ASSIS SOCIAL",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Unidades e serviços",
-      "telefones": [
-        "(42) 2828-0284"
-      ]
-    },
-    {
-      "ramal": "285",
-      "setor": "CRAS Vila Nova - ASSIS SOCIAL",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Unidades e serviços",
-      "telefones": [
-        "(42) 2828-0285"
-      ]
-    },
-    {
-      "ramal": "651",
-      "setor": "CRAS Tangará - ASSIS SOCIAL",
-      "secretaria": "Secretaria Municipal de Assistência Social",
-      "grupo": "Unidades e serviços",
-      "telefones": [
-        "(42) 3436-2651"
-      ]
-    },
-    {
-      "ramal": "237",
-      "setor": "Agricultura e Pecuária - Recepção",
       "secretaria": "Secretaria de Agricultura e Pecuária",
-      "grupo": "",
-      "telefones": [
-        "(42) 2828-0237",
-        "(42) 3436-3237"
+      "categoria": "ATENDIMENTO",
+      "contatos": [
+        {
+          "setor": "Agricultura e Pecuária - Recepção",
+          "ramais": [
+            "237"
+          ],
+          "telefones": [
+            "3436-3237"
+          ]
+        },
+        {
+          "setor": "Agricultura e Pecuária - Secretária",
+          "ramais": [
+            "292"
+          ],
+          "telefones": []
+        }
       ]
     },
     {
-      "ramal": "292",
-      "setor": "Agricultura e Pecuária - Secretária",
-      "secretaria": "Secretaria de Agricultura e Pecuária",
-      "grupo": "",
-      "telefones": [
-        "(42) 2828-0292"
-      ]
-    },
-    {
-      "ramal": "293",
-      "setor": "Secretaria de Meio Ambiente",
       "secretaria": "Secretaria de Meio Ambiente",
-      "grupo": "",
-      "telefones": [
-        "(42) 2828-0293"
+      "categoria": "ATENDIMENTO",
+      "contatos": [
+        {
+          "setor": "Secretaria de Meio Ambiente",
+          "ramais": [
+            "293"
+          ],
+          "telefones": [
+            "2828-0293"
+          ]
+        }
       ]
     },
     {
-      "ramal": "342",
-      "setor": "Setor de Identificação",
-      "secretaria": "Secretaria de Meio Ambiente",
-      "grupo": "",
-      "telefones": [
-        "(42) 3436-1277"
-      ]
-    },
-    {
-      "ramal": "270",
-      "setor": "Secretaria de Infraestrutura",
       "secretaria": "Secretaria de Infraestrutura",
-      "grupo": "",
-      "telefones": [
-        "(42) 2828-0270",
-        "(42) 3436-1270"
+      "categoria": "ATENDIMENTO",
+      "contatos": [
+        {
+          "setor": "Secretaria de Infraestrutura",
+          "ramais": [
+            "270"
+          ],
+          "telefones": [
+            "3436-1270"
+          ]
+        }
       ]
     },
     {
-      "ramal": "464",
-      "setor": "Secretaria de Esportes",
       "secretaria": "Secretaria de Esportes, Recreação e Cultura",
-      "grupo": "",
-      "telefones": [
-        "(42) 3436-1464"
-      ]
-    },
-    {
-      "ramal": "267",
-      "setor": "Cultura / Biblioteca",
-      "secretaria": "Secretaria de Esportes, Recreação e Cultura",
-      "grupo": "",
-      "telefones": [
-        "(42) 2828-0267"
+      "categoria": "ATENDIMENTO",
+      "contatos": [
+        {
+          "setor": "Secretaria de Esportes",
+          "ramais": [
+            "464"
+          ],
+          "telefones": [
+            "3436-1464"
+          ]
+        },
+        {
+          "setor": "Cultura / Biblioteca",
+          "ramais": [
+            "267"
+          ],
+          "telefones": [
+            "2828-0267"
+          ]
+        }
       ]
     }
   ]
